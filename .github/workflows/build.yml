@@ -6,6 +6,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Загрузка файлов репозитория
+        uses: actions/checkout@v4
       - name: Распаковка проекта
         run: |
           unzip -o LavenderTuner_v6.0.zip -d extracted
